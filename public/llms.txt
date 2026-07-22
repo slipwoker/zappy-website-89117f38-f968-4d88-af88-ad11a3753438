@@ -7,137 +7,137 @@
 ## Pages
 
 ### דף הבית
-https://example.com
+https://start-game.zappy5.app
 INDE GAME - חנות אונליין לציוד גיימינג איכותי. אוזניות, עכבר ואביזרים נלווים לגיימרים אמיתיים. שילוב מושלם של ביצועים, סטייל ונוחות. משלוחים בכל הארץ.
 
 ### דף הבית
-https://example.com/page-2
+https://start-game.zappy5.app/page-2
 דף הבית | סטארט גיים
 
 ### מוצרי אינדה
-https://example.com/collections/indeproducts
+https://start-game.zappy5.app/collections/indeproducts
 מוצרי אינדה | סטארט גיים
 
 ### News
-https://example.com/blogs/news
+https://start-game.zappy5.app/blogs/news
 News | סטארט גיים
 
 ### Agents.Md
-https://example.com/agents.md
+https://start-game.zappy5.app/agents.md
 Agents.Md | סטארט גיים
 
 ### Contact
-https://example.com/pages/contact
+https://start-game.zappy5.app/pages/contact
 Contact | סטארט גיים
 
 ### ביקורות מוצרים
-https://example.com/pages/reviews
+https://start-game.zappy5.app/pages/reviews
 ביקורות מוצרים | סטארט גיים
 
 ### Home page
-https://example.com/collections/frontpage
+https://start-game.zappy5.app/collections/frontpage
 Home page | סטארט גיים
 
 ### אוזניות גיימינג אינדה
-https://example.com/products/inde-headphones
+https://start-game.zappy5.app/products/inde-headphones
 אוזניות גיימינג אינדה | סטארט גיים
 
 ### משטח גיימינג אינדה
-https://example.com/products/משטח-גיימינג-אינדה
+https://start-game.zappy5.app/products/משטח-גיימינג-אינדה
 משטח גיימינג אינדה | סטארט גיים
 
 ### ערכת חזרה לבית ספר
-https://example.com/products/back-2-school-inde
+https://start-game.zappy5.app/products/back-2-school-inde
 ערכת חזרה לבית ספר | סטארט גיים
 
 ### חולצת אינדה
-https://example.com/products/inde-shirt
+https://start-game.zappy5.app/products/inde-shirt
 חולצת אינדה | סטארט גיים
 
 ### תיק בית ספר אינדה
-https://example.com/products/inde-bag
+https://start-game.zappy5.app/products/inde-bag
 תיק בית ספר אינדה | סטארט גיים
 
 ### בקבוק אינדה (750 מ״ל)
-https://example.com/products/bottle-750
+https://start-game.zappy5.app/products/bottle-750
 בקבוק אינדה (750 מ״ל) | סטארט גיים
 
 ### כובע אינדה
-https://example.com/products/cap
+https://start-game.zappy5.app/products/cap
 כובע אינדה | סטארט גיים
 
 ### ג'רסי
-https://example.com/products/indebedlines
+https://start-game.zappy5.app/products/indebedlines
 ג&#39;רסי | סטארט גיים
 
 ### קיץ 2026
-https://example.com/products/indenewschoolkit
+https://start-game.zappy5.app/products/indenewschoolkit
 קיץ 2026 | סטארט גיים
 
 ### מגבת חוף אינדה
-https://example.com/products/beach-towel
+https://start-game.zappy5.app/products/beach-towel
 מגבת חוף אינדה | סטארט גיים
 
 ### מגבת אמבט אינדה
-https://example.com/products/bath-towel
+https://start-game.zappy5.app/products/bath-towel
 מגבת אמבט אינדה | סטארט גיים
 
 ### שמיכת ג'רסי יחיד אינדה
-https://example.com/products/blanket
+https://start-game.zappy5.app/products/blanket
 שמיכת ג&#39;רסי יחיד אינדה | סטארט גיים
 
 ### מיקרוסאטן
-https://example.com/products/indesheetsmicro
+https://start-game.zappy5.app/products/indesheetsmicro
 מיקרוסאטן | סטארט גיים
 
 ### רוצה בננה
-https://example.com/products/indecapbanana
+https://start-game.zappy5.app/products/indecapbanana
 רוצה בננה | סטארט גיים
 
 ### חיפוש
-https://example.com/search
+https://start-game.zappy5.app/search
 חיפוש | סטארט גיים
 
 ### קטלוגים
-https://example.com/collections
+https://start-game.zappy5.app/collections
 קטלוגים | סטארט גיים
 
 ### ההזמנה שלך
-https://example.com/cart
+https://start-game.zappy5.app/cart
 ההזמנה שלך | סטארט גיים
 
 ### קטלוג
-https://example.com/collections/all
+https://start-game.zappy5.app/collections/all
 קטלוג | סטארט גיים
 
 ### מדיניות משלוחים
-https://example.com/policies/shipping-policy
+https://start-game.zappy5.app/policies/shipping-policy
 מדיניות משלוחים | סטארט גיים
 
 ### מדיניות הפרטיות
-https://example.com/policies/privacy-policy
+https://start-game.zappy5.app/policies/privacy-policy
 מדיניות הפרטיות | סטארט גיים
 
 ### מדיניות החזרים
-https://example.com/policies/refund-policy
+https://start-game.zappy5.app/policies/refund-policy
 מדיניות החזרים | סטארט גיים
 
 ### תודה רבה - פנייתך התקבלה | סטארט גיים
-https://example.com/thank-you
+https://start-game.zappy5.app/thank-you
 תודה רבה על פנייתך לסטארט גיים. פנייתך התקבלה בהצלחה ונציג מטעמנו יחזור אליך בהקדם האפשרי בנוגע לציוד הגיימינג, אוזניות או עכבר שביקשת.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://example.com/privacy
+https://start-game.zappy5.app/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://example.com/terms
+https://start-game.zappy5.app/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://example.com/accessibility
+https://start-game.zappy5.app/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -147,8 +147,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://example.com/pages/contact
-- Endpoint: https://example.com/api/email/contact-form
+- URL: https://start-game.zappy5.app/pages/contact
+- Endpoint: https://start-game.zappy5.app/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -183,6 +183,6 @@ Information Technology
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://example.com/sitemap.xml
-- Robots: https://example.com/robots.txt
-- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Sitemap (XML): https://start-game.zappy5.app/sitemap.xml
+- Robots: https://start-game.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://start-game.zappy5.app/llms-full.txt
