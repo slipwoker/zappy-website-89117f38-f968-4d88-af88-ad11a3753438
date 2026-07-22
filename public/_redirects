@@ -1,0 +1,47 @@
+# Clean URL redirects for Render static hosting
+# Generated: 2026-07-22T20:43:34.953Z
+# NOTE: Render uses render.yaml for routing, not _redirects (that is Netlify)
+# This file is kept for reference only
+
+/page-2  /page-2.html  200!
+/collections/indeproducts  /collections/indeproducts.html  200!
+/blogs/news  /blogs/news.html  200!
+/agents.md  /agents-md.html  200!
+/pages/contact  /pages/contact.html  200!
+/pages/reviews  /pages/reviews.html  200!
+/collections/frontpage  /collections/frontpage.html  200!
+/products/inde-headphones  /products/inde-headphones.html  200!
+/products%2F%D7%9E%D7%A9%D7%98%D7%97-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%99%D7%A0%D7%93%D7%94  /products/משטח-גיימינג-אינדה/index.html  200!
+/products/back-2-school-inde  /products/back-2-school-inde.html  200!
+/products/inde-shirt  /products/inde-shirt.html  200!
+/products/inde-bag  /products/inde-bag.html  200!
+/products/bottle-750  /products/bottle-750.html  200!
+/products/cap  /products/cap.html  200!
+/products/indebedlines  /products/indebedlines.html  200!
+/products/indenewschoolkit  /products/indenewschoolkit.html  200!
+/products/beach-towel  /products/beach-towel.html  200!
+/products/bath-towel  /products/bath-towel.html  200!
+/products/blanket  /products/blanket.html  200!
+/products/indesheetsmicro  /products/indesheetsmicro.html  200!
+/products/indecapbanana  /products/indecapbanana.html  200!
+/search  /search.html  200!
+/collections  /collections.html  200!
+/cart  /cart.html  200!
+/collections/all  /collections/all.html  200!
+/policies/shipping-policy  /policies/shipping-policy.html  200!
+/policies/privacy-policy  /policies/privacy-policy.html  200!
+/policies/refund-policy  /policies/refund-policy.html  200!
+/privacy  /privacy.html  200!
+/accessibility  /accessibility.html  200!
+/terms  /terms.html  200!
+/thank-you  /thank-you.html  200!
+
+# Legal pages - redirect old .html URLs to friendly URLs
+/privacy.html  /privacy  301
+/accessibility.html  /accessibility  301
+/terms.html  /terms  301
+
+/  /index.html  200!
+
+# SPA fallback - serve index.html for all unmatched routes
+/*  /index.html  200
