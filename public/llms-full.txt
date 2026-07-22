@@ -2,13 +2,13 @@
 
 INDE GAME - חנות אונליין לציוד גיימינג איכותי. אוזניות, עכבר ואביזרים נלווים לגיימרים אמיתיים. שילוב מושלם של ביצועים, סטייל ונוחות. משלוחים בכל הארץ.
 
-Source: https://-89117f38.zappy5.app
+Source: https://example.com
 
 ---
 
 ## סטארט גיים | Information Technology
 
-URL: https://-89117f38.zappy5.app
+URL: https://example.com
 Description: INDE GAME - חנות אונליין לציוד גיימינג איכותי. אוזניות, עכבר ואביזרים נלווים לגיימרים אמיתיים. שילוב מושלם של ביצועים, סטייל ונוחות. משלוחים בכל הארץ.
 
 סטארט גיים | Information Technology
@@ -525,7 +525,7 @@ Contact
 
 ## דף הבית — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/page-2
+URL: https://example.com/page-2
 Description: דף הבית | סטארט גיים
 
 דף הבית — סטארט גיים
@@ -1013,7 +1013,7 @@ Arik Elishkov
 
 ## מוצרי אינדה — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/collections/indeproducts
+URL: https://example.com/collections/indeproducts
 Description: מוצרי אינדה | סטארט גיים
 
 מוצרי אינדה — סטארט גיים
@@ -1644,7 +1644,7 @@ L
 
 ## News — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/blogs/news
+URL: https://example.com/blogs/news
 Description: News | סטארט גיים
 
 News — סטארט גיים
@@ -1948,7 +1948,7 @@ Contact
 
 ## Agents.Md — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/agents.md
+URL: https://example.com/agents.md
 Description: Agents.Md | סטארט גיים
 
 Agents.Md — סטארט גיים
@@ -2149,7 +2149,7 @@ Contact
 
 ## Contact — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/pages/contact
+URL: https://example.com/pages/contact
 Description: Contact | סטארט גיים
 
 Contact — סטארט גיים
@@ -2465,7 +2465,7 @@ Send us a note
 
 ## ביקורות מוצרים — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/pages/reviews
+URL: https://example.com/pages/reviews
 Description: ביקורות מוצרים | סטארט גיים
 
 ביקורות מוצרים — סטארט גיים
@@ -2996,7 +2996,7 @@ Arik Elishkov
 
 ## Home page — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/collections/frontpage
+URL: https://example.com/collections/frontpage
 Description: Home page | סטארט גיים
 
 Home page — סטארט גיים
@@ -3257,7 +3257,7 @@ Contact
 
 ## אוזניות גיימינג אינדה — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/inde-headphones
+URL: https://example.com/products/inde-headphones
 Description: אוזניות גיימינג אינדה | סטארט גיים
 
 אוזניות גיימינג אינדה — סטארט גיים
@@ -3784,7 +3784,7 @@ Quick Shop
 
 ## משטח גיימינג אינדה — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/משטח-גיימינג-אינדה
+URL: https://example.com/products/משטח-גיימינג-אינדה
 Description: משטח גיימינג אינדה | סטארט גיים
 
 משטח גיימינג אינדה — סטארט גיים
@@ -4335,7 +4335,7 @@ Contact
 
 ## ערכת חזרה לבית ספר — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/back-2-school-inde
+URL: https://example.com/products/back-2-school-inde
 Description: ערכת חזרה לבית ספר | סטארט גיים
 
 ערכת חזרה לבית ספר — סטארט גיים
@@ -5071,7 +5071,7 @@ Related items
 
 ## חולצת אינדה — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/inde-shirt
+URL: https://example.com/products/inde-shirt
 Description: חולצת אינדה | סטארט גיים
 
 חולצת אינדה — סטארט גיים
@@ -5740,7 +5740,7 @@ Quick Shop
 
 ## תיק בית ספר אינדה — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/inde-bag
+URL: https://example.com/products/inde-bag
 Description: תיק בית ספר אינדה | סטארט גיים
 
 תיק בית ספר אינדה — סטארט גיים
@@ -6175,7 +6175,7 @@ Sold out
 
 ## בקבוק אינדה (750 מ״ל) — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/bottle-750
+URL: https://example.com/products/bottle-750
 Description: בקבוק אינדה (750 מ״ל) | סטארט גיים
 
 בקבוק אינדה (750 מ״ל) — סטארט גיים
@@ -6619,7 +6619,7 @@ Contact
 
 ## כובע אינדה — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/cap
+URL: https://example.com/products/cap
 Description: כובע אינדה | סטארט גיים
 
 כובע אינדה — סטארט גיים
@@ -7164,7 +7164,7 @@ Contact
 
 ## ג&#39;רסי — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/indebedlines
+URL: https://example.com/products/indebedlines
 Description: ג&#39;רסי | סטארט גיים
 
 ג'רסי — סטארט גיים
@@ -7690,7 +7690,7 @@ Quick Shop
 
 ## קיץ 2026 — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/indenewschoolkit
+URL: https://example.com/products/indenewschoolkit
 Description: קיץ 2026 | סטארט גיים
 
 קיץ 2026 — סטארט גיים
@@ -8254,7 +8254,7 @@ Quick Shop
 
 ## מגבת חוף אינדה — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/beach-towel
+URL: https://example.com/products/beach-towel
 Description: מגבת חוף אינדה | סטארט גיים
 
 מגבת חוף אינדה — סטארט גיים
@@ -8670,7 +8670,7 @@ Quick Shop
 
 ## מגבת אמבט אינדה — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/bath-towel
+URL: https://example.com/products/bath-towel
 Description: מגבת אמבט אינדה | סטארט גיים
 
 מגבת אמבט אינדה — סטארט גיים
@@ -9182,7 +9182,7 @@ Contact
 
 ## שמיכת ג&#39;רסי יחיד אינדה — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/blanket
+URL: https://example.com/products/blanket
 Description: שמיכת ג&#39;רסי יחיד אינדה | סטארט גיים
 
 שמיכת ג'רסי יחיד אינדה — סטארט גיים
@@ -9721,7 +9721,7 @@ Contact
 
 ## מיקרוסאטן — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/indesheetsmicro
+URL: https://example.com/products/indesheetsmicro
 Description: מיקרוסאטן | סטארט גיים
 
 מיקרוסאטן — סטארט גיים
@@ -10350,7 +10350,7 @@ Contact
 
 ## רוצה בננה — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/products/indecapbanana
+URL: https://example.com/products/indecapbanana
 Description: רוצה בננה | סטארט גיים
 
 רוצה בננה — סטארט גיים
@@ -10947,7 +10947,7 @@ Quick Shop
 
 ## חיפוש — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/search
+URL: https://example.com/search
 Description: חיפוש | סטארט גיים
 
 חיפוש — סטארט גיים
@@ -11142,7 +11142,7 @@ Contact
 
 ## קטלוגים — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/collections
+URL: https://example.com/collections
 Description: קטלוגים | סטארט גיים
 
 קטלוגים — סטארט גיים
@@ -11338,7 +11338,7 @@ Contact
 
 ## ההזמנה שלך — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/cart
+URL: https://example.com/cart
 Description: ההזמנה שלך | סטארט גיים
 
 ההזמנה שלך — סטארט גיים
@@ -11533,7 +11533,7 @@ Contact
 
 ## קטלוג — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/collections/all
+URL: https://example.com/collections/all
 Description: קטלוג | סטארט גיים
 
 קטלוג — סטארט גיים
@@ -12127,7 +12127,7 @@ Contact
 
 ## מדיניות משלוחים — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/policies/shipping-policy
+URL: https://example.com/policies/shipping-policy
 Description: מדיניות משלוחים | סטארט גיים
 
 מדיניות משלוחים — סטארט גיים
@@ -12473,7 +12473,7 @@ Contact
 
 ## מדיניות הפרטיות — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/policies/privacy-policy
+URL: https://example.com/policies/privacy-policy
 Description: מדיניות הפרטיות | סטארט גיים
 
 מדיניות הפרטיות — סטארט גיים
@@ -13009,7 +13009,7 @@ indegamingx@gmail.com
 
 ## מדיניות החזרים — סטארט גיים
 
-URL: https://-89117f38.zappy5.app/policies/refund-policy
+URL: https://example.com/policies/refund-policy
 Description: מדיניות החזרים | סטארט גיים
 
 מדיניות החזרים — סטארט גיים
@@ -13228,7 +13228,7 @@ Contact
 
 ## מדיניות פרטיות
 
-URL: https://-89117f38.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -13518,7 +13518,7 @@ Contact
 
 ## הצהרת נגישות
 
-URL: https://-89117f38.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -13817,7 +13817,7 @@ Contact
 
 ## תנאי שימוש
 
-URL: https://-89117f38.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -14135,7 +14135,7 @@ Contact
 
 ## תודה רבה - פנייתך התקבלה | סטארט גיים
 
-URL: https://-89117f38.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה רבה על פנייתך לסטארט גיים. פנייתך התקבלה בהצלחה ונציג מטעמנו יחזור אליך בהקדם האפשרי בנוגע לציוד הגיימינג, אוזניות או עכבר שביקשת.
 
 תודה רבה - פנייתך התקבלה | סטארט גיים
